@@ -1,0 +1,570 @@
+{
+ "units": "m",
+ "axes": "x east, y north, origin inside SW corner of living room",
+ "dimensions": "estimated from video, not measured",
+ "levels": [
+  {
+   "name": "LEVEL 1",
+   "footprint": [
+    [
+     -0.25,
+     -0.25
+    ],
+    [
+     5.9,
+     -0.25
+    ],
+    [
+     5.9,
+     -2.95
+    ],
+    [
+     9.75,
+     -2.95
+    ],
+    [
+     9.75,
+     13.65
+    ],
+    [
+     1.45,
+     13.65
+    ],
+    [
+     1.45,
+     12.8
+    ],
+    [
+     -0.25,
+     12.8
+    ]
+   ],
+   "rooms": [
+    {
+     "id": "living",
+     "label": "LIVING ROOM",
+     "rects": [
+      [
+       0,
+       0,
+       6,
+       5.9
+      ]
+     ],
+     "finish": "wood",
+     "video": "0:42",
+     "area": 35.4
+    },
+    {
+     "id": "kitchen",
+     "label": "KITCHEN",
+     "rects": [
+      [
+       0,
+       5.9,
+       6,
+       9.6
+      ],
+      [
+       6.15,
+       7.55,
+       7.3,
+       9.6
+      ]
+     ],
+     "finish": "wood",
+     "video": "0:34",
+     "area": 24.6
+    },
+    {
+     "id": "hall",
+     "label": "HALL",
+     "rects": [
+      [
+       0,
+       9.6,
+       1.45,
+       12.55
+      ]
+     ],
+     "finish": "wood",
+     "video": "0:20",
+     "area": 4.3
+    },
+    {
+     "id": "guest_bath",
+     "label": "GUEST SHOWER",
+     "rects": [
+      [
+       1.6,
+       9.7,
+       5.05,
+       11.0
+      ]
+     ],
+     "finish": "wet",
+     "video": "2:02",
+     "area": 4.5
+    },
+    {
+     "id": "bed3",
+     "label": "BEDROOM 4 / STUDY",
+     "rects": [
+      [
+       1.6,
+       11.1,
+       5.05,
+       13.4
+      ]
+     ],
+     "finish": "wood",
+     "video": "1:54",
+     "area": 7.9
+    },
+    {
+     "id": "bed1",
+     "label": "BEDROOM 2",
+     "rects": [
+      [
+       5.2,
+       9.7,
+       9.5,
+       13.4
+      ]
+     ],
+     "finish": "wood",
+     "video": "1:22",
+     "area": 15.9
+    },
+    {
+     "id": "bath1",
+     "label": "EN-SUITE",
+     "rects": [
+      [
+       7.45,
+       7.55,
+       9.5,
+       9.6
+      ]
+     ],
+     "finish": "wet",
+     "video": "1:30",
+     "area": 4.2
+    },
+    {
+     "id": "stairhall",
+     "label": "STAIRS",
+     "rects": [
+      [
+       6.15,
+       5.5,
+       9.5,
+       7.4
+      ]
+     ],
+     "finish": "wood",
+     "video": "1:18",
+     "area": 6.4
+    },
+    {
+     "id": "bath2",
+     "label": "BATH",
+     "rects": [
+      [
+       7.35,
+       2.7,
+       9.5,
+       5.35
+      ]
+     ],
+     "finish": "wet",
+     "video": "1:48",
+     "area": 5.7
+    },
+    {
+     "id": "bed2",
+     "label": "BEDROOM 3",
+     "rects": [
+      [
+       6.15,
+       -2.7,
+       9.5,
+       2.6
+      ],
+      [
+       6.15,
+       2.6,
+       7.25,
+       5.35
+      ]
+     ],
+     "finish": "wood",
+     "video": "1:38",
+     "area": 20.8
+    }
+   ],
+   "outdoor": [
+    {
+     "id": "terrace1",
+     "label": "TERRACE",
+     "rect": [
+      0,
+      -6.0,
+      5.9,
+      -0.25
+     ]
+    }
+   ],
+   "openings": [
+    {
+     "type": "slide",
+     "wall": "h",
+     "start": 0.7,
+     "end": 5.0,
+     "wall_from": -0.25,
+     "wall_to": 0
+    },
+    {
+     "type": "door",
+     "wall": "h",
+     "start": 0.3,
+     "end": 1.2,
+     "wall_from": 12.55,
+     "wall_to": 12.8
+    },
+    {
+     "type": "open",
+     "wall": "v",
+     "start": 5.55,
+     "end": 6.85,
+     "wall_from": 6,
+     "wall_to": 6.15
+    },
+    {
+     "type": "open",
+     "wall": "v",
+     "start": 7.95,
+     "end": 9.6,
+     "wall_from": 6,
+     "wall_to": 6.15
+    },
+    {
+     "type": "door",
+     "wall": "v",
+     "start": 11.25,
+     "end": 12.05,
+     "wall_from": 1.45,
+     "wall_to": 1.6
+    },
+    {
+     "type": "door",
+     "wall": "v",
+     "start": 10.0,
+     "end": 10.75,
+     "wall_from": 1.45,
+     "wall_to": 1.6
+    },
+    {
+     "type": "door",
+     "wall": "h",
+     "start": 5.35,
+     "end": 6.2,
+     "wall_from": 9.6,
+     "wall_to": 9.7
+    },
+    {
+     "type": "door",
+     "wall": "h",
+     "start": 7.65,
+     "end": 8.4,
+     "wall_from": 9.6,
+     "wall_to": 9.7
+    },
+    {
+     "type": "door",
+     "wall": "h",
+     "start": 6.25,
+     "end": 7.1,
+     "wall_from": 5.35,
+     "wall_to": 5.5
+    },
+    {
+     "type": "door",
+     "wall": "v",
+     "start": 3.6,
+     "end": 4.35,
+     "wall_from": 7.25,
+     "wall_to": 7.35
+    },
+    {
+     "type": "window",
+     "wall": "h",
+     "start": 7.2,
+     "end": 8.7,
+     "wall_from": -2.95,
+     "wall_to": -2.7
+    },
+    {
+     "type": "window",
+     "wall": "h",
+     "start": 6.6,
+     "end": 8.3,
+     "wall_from": 13.4,
+     "wall_to": 13.65
+    },
+    {
+     "type": "window",
+     "wall": "h",
+     "start": 2.7,
+     "end": 3.9,
+     "wall_from": 13.4,
+     "wall_to": 13.65
+    }
+   ]
+  },
+  {
+   "name": "LEVEL 2",
+   "footprint": [
+    [
+     -0.25,
+     4.25
+    ],
+    [
+     5.9,
+     4.25
+    ],
+    [
+     5.9,
+     0.65
+    ],
+    [
+     9.75,
+     0.65
+    ],
+    [
+     9.75,
+     12.8
+    ],
+    [
+     -0.25,
+     12.8
+    ]
+   ],
+   "rooms": [
+    {
+     "id": "primary",
+     "label": "PRIMARY BEDROOM",
+     "rects": [
+      [
+       0,
+       4.5,
+       6,
+       10.4
+      ],
+      [
+       6,
+       5.35,
+       6.85,
+       7.45
+      ]
+     ],
+     "finish": "wood",
+     "video": "2:06",
+     "area": 37.2
+    },
+    {
+     "id": "dressing",
+     "label": "WALK-IN WARDROBE",
+     "rects": [
+      [
+       6.15,
+       7.6,
+       9.5,
+       10.4
+      ]
+     ],
+     "finish": "wood",
+     "video": "2:28",
+     "area": 9.4
+    },
+    {
+     "id": "primary_bath",
+     "label": "PRIMARY BATH",
+     "rects": [
+      [
+       6.15,
+       0.9,
+       8.05,
+       5.35
+      ],
+      [
+       8.05,
+       0.9,
+       9.5,
+       1.5
+      ]
+     ],
+     "finish": "wet",
+     "video": "2:52",
+     "area": 9.3
+    },
+    {
+     "id": "primary_wc",
+     "label": "WC*",
+     "rects": [
+      [
+       8.15,
+       1.6,
+       9.5,
+       3.0
+      ]
+     ],
+     "finish": "wet",
+     "video": "3:00",
+     "area": 1.9
+    },
+    {
+     "id": "primary_shower",
+     "label": "SHOWER",
+     "rects": [
+      [
+       8.15,
+       3.1,
+       9.5,
+       5.35
+      ]
+     ],
+     "finish": "wet",
+     "video": "3:00",
+     "area": 3.0
+    },
+    {
+     "id": "stair2",
+     "label": "STAIRS",
+     "rects": [
+      [
+       6.95,
+       5.5,
+       9.5,
+       7.45
+      ]
+     ],
+     "finish": "void",
+     "video": "2:08",
+     "area": 5.0
+    },
+    {
+     "id": "storage",
+     "label": "STORAGE (sloped ceiling)",
+     "rects": [
+      [
+       0,
+       10.55,
+       9.5,
+       12.55
+      ]
+     ],
+     "finish": "plain",
+     "video": "2:46",
+     "area": 19.0
+    }
+   ],
+   "outdoor": [
+    {
+     "id": "terrace2",
+     "label": "PRIMARY TERRACE",
+     "rect": [
+      0,
+      0,
+      5.9,
+      4.25
+     ]
+    },
+    {
+     "id": "dormer",
+     "label": "",
+     "rect": [
+      7.3,
+      -0.35,
+      8.7,
+      0.65
+     ]
+    }
+   ],
+   "openings": [
+    {
+     "type": "slide",
+     "wall": "h",
+     "start": 0.8,
+     "end": 5.1,
+     "wall_from": 4.25,
+     "wall_to": 4.5
+    },
+    {
+     "type": "open",
+     "wall": "v",
+     "start": 8.35,
+     "end": 9.65,
+     "wall_from": 6,
+     "wall_to": 6.15
+    },
+    {
+     "type": "window",
+     "wall": "h",
+     "start": 7.55,
+     "end": 8.45,
+     "wall_from": 0.65,
+     "wall_to": 0.9
+    },
+    {
+     "type": "door",
+     "wall": "v",
+     "start": 1.75,
+     "end": 2.5,
+     "wall_from": 8.05,
+     "wall_to": 8.15
+    },
+    {
+     "type": "open",
+     "wall": "v",
+     "start": 3.4,
+     "end": 5.0,
+     "wall_from": 8.05,
+     "wall_to": 8.15
+    },
+    {
+     "type": "door",
+     "wall": "h",
+     "start": 4.95,
+     "end": 5.75,
+     "wall_from": 10.4,
+     "wall_to": 10.55
+    },
+    {
+     "type": "glass",
+     "wall": "v",
+     "start": 5.5,
+     "end": 6.5,
+     "wall_from": 6.85,
+     "wall_to": 6.95
+    },
+    {
+     "type": "door",
+     "wall": "v",
+     "start": 6.55,
+     "end": 7.4,
+     "wall_from": 6.85,
+     "wall_to": 6.95
+    },
+    {
+     "type": "glass",
+     "wall": "h",
+     "start": 6.95,
+     "end": 7.9,
+     "wall_from": 5.35,
+     "wall_to": 5.5
+    }
+   ]
+  }
+ ]
+}
